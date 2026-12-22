@@ -1,7 +1,7 @@
 {
   "id": "clean-desktop-menu",
   "name": "Clean desktop menu",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Makes the desktop's right-click menu shorter and removes its border.",
   "author": "5192570",
   "repository": "https://github.com/5192570/clean-desktop-menu",
@@ -16,10 +16,12 @@
     "tidy": {"type": "switch", "label": "Hide Cut, Copy and Move to Trash when nothing is selected", "default": true},
     "group": {"type": "switch", "label": "Put the icon entries into one group", "default": true},
     "customize": {"type": "switch", "label": "Put the wallpaper, display and settings entries into one group", "default": true},
-    "refresh": {"type": "switch", "label": "Add Refresh", "default": false}
+    "refresh": {"type": "switch", "label": "Add Refresh", "default": false},
+    "position": {"type": "choice", "label": "Menu position", "default": "center",
+                 "choices": {"left": "Left of pointer", "center": "Centered", "right": "Right of pointer"}}
   },
   "desktop_menu": {
     "icon_row": "{{icons}}", "hide_unusable": "{{tidy}}", "group_icons": "{{group}}", "group_name": "Desktop Icons",
-    "customize": "{{customize}}", "refresh": "{{refresh}}"
+    "customize": "{{customize}}", "refresh": "{{refresh}}", "position": "{{position}}"
   }
 }

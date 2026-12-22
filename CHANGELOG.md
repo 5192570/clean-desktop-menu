@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- New option, Menu position: left of the pointer, centered as before, or right of it. It counts for the menus of icons too.
+- Needs the newest tessel-mods.
+
 ## 0.2.1
 
 - Refresh is on top of the file entries, and Desktop Icons is between System Monitor and Customize. The places come from
