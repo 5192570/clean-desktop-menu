@@ -1,2 +1,14 @@
 /* The desktop's menus and their submenus. */
 .tessel-shell-desktop popover.menu > contents { border-width: {{border}}; }
+/* The row of icons: flat, with a thin line between them and one below, like the lines between the parts of the menu. */
+.tessel-shell-desktop popover.menu .horizontal-buttons { padding-bottom: 6px; border-bottom: 1px solid alpha(currentColor, 0.13); }
+.tessel-shell-desktop popover.menu .horizontal-buttons > button {
+  min-height: 32px; margin: 0; padding: 0 6px; border: none; border-radius: 4px; background: none; box-shadow: none; color: inherit;
+  -gtk-icon-size: 14px;
+}
+.tessel-shell-desktop popover.menu .horizontal-buttons > button:not(:first-child) {
+  background: linear-gradient(alpha(currentColor, 0.13), alpha(currentColor, 0.13)) no-repeat left center / 1px 16px;
+}
+.tessel-shell-desktop popover.menu .horizontal-buttons > button:hover,
+.tessel-shell-desktop popover.menu .horizontal-buttons > button:focus-visible { background-color: alpha(currentColor, 0.14); }
+.tessel-shell-desktop popover.menu .horizontal-buttons > button:active { background-color: alpha(currentColor, 0.22); }
