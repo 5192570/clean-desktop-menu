@@ -1,0 +1,2 @@
+/* The desktop's menus and their submenus. */
+.tessel-shell-desktop popover.menu > contents { border-width: {{border}}; }

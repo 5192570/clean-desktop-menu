@@ -1,0 +1,18 @@
+{
+  "id": "clean-desktop-menu",
+  "name": "Clean desktop menu",
+  "version": "0.1.0",
+  "description": "Makes the desktop's right-click menu shorter and removes its border.",
+  "author": "5192570",
+  "repository": "https://github.com/5192570/clean-desktop-menu",
+  "license": "GPL-3.0-or-later",
+  "kind": "style",
+  "component": "tessel-shell",
+  "tessel": ["0.1.0-25"],
+  "settings": {
+    "border": {"type": "switch", "label": "Remove the border", "default": true, "on": "0px", "off": "1px"},
+    "tidy": {"type": "switch", "label": "Hide Cut, Copy and Move to Trash when nothing is selected", "default": true},
+    "group": {"type": "switch", "label": "Put the icon entries into one group", "default": true}
+  },
+  "desktop_menu": {"hide_unusable": "{{tidy}}", "group_icons": "{{group}}", "group_name": "Desktop Icons"}
+}
