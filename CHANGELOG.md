@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- Refresh is on top of the file entries, and Desktop Icons is between System Monitor and Customize. The places come from
+  tessel-mods, so this needs its newest version too.
+- The menu is wider, so the arrows are clear of the names and the icons are easier to hit. The width is an option.
+
 ## 0.2.0
 
 - The three Open entries are a row of icons.

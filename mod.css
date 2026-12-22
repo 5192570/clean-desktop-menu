@@ -1,7 +1,8 @@
 /* The desktop's menus and their submenus. */
 .tessel-shell-desktop popover.menu > contents { border-width: {{border}}; }
-/* The row of icons: flat, with a thin line between them and one below, like the lines between the parts of the menu. */
-.tessel-shell-desktop popover.menu .horizontal-buttons { padding-bottom: 6px; border-bottom: 1px solid alpha(currentColor, 0.13); }
+/* The row of icons: flat, with a thin line between them and one below, like the lines between the parts of the menu.
+   Its width makes the whole menu wider, so that the arrows of the groups are clear of the names. */
+.tessel-shell-desktop popover.menu .horizontal-buttons { min-width: {{width}}px; padding-bottom: 6px; border-bottom: 1px solid alpha(currentColor, 0.13); }
 .tessel-shell-desktop popover.menu .horizontal-buttons > button {
   min-height: 32px; margin: 0; padding: 0 6px; border: none; border-radius: 4px; background: none; box-shadow: none; color: inherit;
   -gtk-icon-size: 14px;

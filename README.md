@@ -5,11 +5,12 @@ tessel-mods. Its switches, all on at first but the last:
 
 - **Remove the border** around the menu.
 - **Show the Open entries as a row of icons**: terminal, file manager and web browser, with their names as tooltips.
+  With it on, the menu's width is an option too, normally 170 pixels.
 - **Hide Cut, Copy and Move to Trash when nothing is selected.** They act on the selected icons, so they come back once
   an icon is selected.
 - **Put the icon entries into one group**, Desktop Icons, that opens under the pointer.
 - **Put the wallpaper, display and settings entries into one group**, Customize: Wallpaper, Display and More Settings.
-- **Add Refresh after Paste.** It makes the desktop read its folder again. Tessel notices changes by itself, so there is
-  seldom something to see.
+- **Add Refresh**, above Cut, Copy and Paste. It makes the desktop read its folder again. Tessel notices changes by
+  itself, so there is seldom something to see.
 
 Tested with tessel-shell 0.1.0-25. Not made or endorsed by the Tessel project.
