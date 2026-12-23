@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- The repository is now called tessel-mod-clean-desktop-menu. The old link still works.
+
 ## 0.3.1
 
 - Says which tessel-mods it needs, so that an older one can tell you.
