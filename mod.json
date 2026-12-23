@@ -1,7 +1,7 @@
 {
   "id": "clean-desktop-menu",
   "name": "Clean desktop menu",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Makes the desktop's right-click menu shorter and removes its border.",
   "author": "5192570",
   "repository": "https://github.com/5192570/clean-desktop-menu",
@@ -9,6 +9,7 @@
   "kind": "style",
   "component": "tessel-shell",
   "tessel": ["0.1.0-25"],
+  "tessel_mods": "0.1.0",
   "settings": {
     "border": {"type": "switch", "label": "Remove the border", "default": true, "on": "0px", "off": "1px"},
     "icons": {"type": "switch", "label": "Show the Open entries as a row of icons", "default": true},

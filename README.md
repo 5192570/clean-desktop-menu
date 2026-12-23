@@ -15,4 +15,4 @@ tessel-mods. Its options, all on at first but the last two:
 - **Menu position**: left of the pointer, centered or right of it, for the menus of the desktop and its icons. Normally
   centered, as in Tessel itself.
 
-Tested with tessel-shell 0.1.0-25. Not made or endorsed by the Tessel project.
+Needs tessel-mods 0.1.0 or newer. Tested with tessel-shell 0.1.0-25. Not made or endorsed by the Tessel project.

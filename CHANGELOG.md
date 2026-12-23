@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Says which tessel-mods it needs, so that an older one can tell you.
+
 ## 0.3.0
 
 - New option, Menu position: left of the pointer, centered as before, or right of it. It counts for the menus of icons too.
